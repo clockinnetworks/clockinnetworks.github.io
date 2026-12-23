@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Samina Naz | Social Media Manager & Copywriter · Clockin Networks</title>
-<meta name="description" content="Samina Naz, founder of Clockin Networks. Social media management, copywriting, SEO and guest posts for brands in the US, UK and UAE.">
+<meta name="description" content="Samina Naz, founder of Clockin Networks. Social media management, content design and conversion copywriting for brands in the US, UK and UAE.">
 <meta property="og:title" content="Samina Naz | Social Media Manager & Copywriter">
 <meta property="og:description" content="Social media, Meta ad creatives and copy for brands in the US, UK and UAE.">
 <meta property="og:image" content="https://clockinnetworks.github.io/img/uae-corporate-tax.webp">
@@ -181,8 +181,7 @@ a.row:hover{transform:translateX(6px);border-color:var(--ink);box-shadow:4px 4px
 .links{display:flex;gap:12px;margin-top:36px;flex-wrap:wrap}
 .links a{color:#fff;font-size:15px;text-decoration:none;border:1px solid rgba(255,255,255,.25);padding:9px 16px;border-radius:999px}
 .links a:hover{background:#fff;color:var(--ink)}
-footer{background:var(--ink);color:#8FA1A8;font-size:13.5px;border-top:1px solid rgba(255,255,255,.08);padding:26px 0}
-footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px}
+
 
 /* lightbox */
 .lb{position:fixed;inset:0;background:rgba(10,20,25,.92);display:none;align-items:center;justify-content:center;z-index:50;padding:30px;cursor:zoom-out}
@@ -223,10 +222,76 @@ footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px}
   .marquee .track{font-size:18px}
   .quote{padding:34px 28px}
 }
+
+/* top bar + floating header */
+.topbar{background:var(--teal);color:#fff;font-size:14px;text-align:center;padding:9px 16px}
+.topbar a{color:#fff;font-weight:600;text-decoration:none;border-bottom:1px solid rgba(255,255,255,.5);margin-left:6px}
+.topbar i{display:inline-block;width:8px;height:8px;border-radius:50%;background:var(--sun);margin-right:8px;vertical-align:1px}
+header{background:transparent;backdrop-filter:none;padding:14px 0}
+header.scrolled{box-shadow:none}
+.nav{height:auto;background:rgba(255,255,255,.9);backdrop-filter:blur(12px);border:1px solid var(--line);border-radius:999px;padding:10px 12px 10px 14px;box-shadow:0 10px 30px -18px rgba(19,35,43,.25);transition:box-shadow .2s}
+header.scrolled .nav{box-shadow:0 14px 34px -14px rgba(19,35,43,.3)}
+
+/* hero as a framed banner */
+.hero{padding:10px 0 80px;overflow:visible}
+.hero-panel{position:relative;border-radius:36px;padding:64px 60px 70px;overflow:hidden;
+  background:radial-gradient(circle at 85% 15%,#CFEFE3 0,transparent 45%),radial-gradient(circle at 70% 95%,#DDD3F8 0,transparent 45%),linear-gradient(135deg,#EAF8F2 0%,#F1ECFD 100%);
+  border:1px solid #D7E7E2}
+.hero-panel::before{content:"";position:absolute;inset:0;background-image:radial-gradient(rgba(19,35,43,.09) 1.2px,transparent 1.2px);background-size:22px 22px;mask-image:linear-gradient(90deg,transparent 0,#000 55%);-webkit-mask-image:linear-gradient(90deg,transparent 0,#000 55%);pointer-events:none}
+.hero-panel .hero-grid{position:relative;z-index:1}
+.hero .b1,.hero .b2{display:none}
+.hello{display:inline-flex;align-items:center;gap:10px;margin-bottom:22px}
+.hello .note{transform:rotate(-3deg);font-size:30px}
+.hello .avail{margin:0}
+.hero h1{font-size:clamp(40px,4.9vw,66px);margin:0 0 22px;line-height:1.06}
+.stack{height:520px}
+
+/* contact as matching framed panel */
+.contact{background:transparent;color:var(--ink);padding:40px 0 100px;overflow:visible}
+.contact .b1,.contact .b2{display:none}
+.contact-panel{position:relative;overflow:hidden;border-radius:36px;padding:70px 60px;color:#fff;
+  background:radial-gradient(circle at 90% 10%,rgba(255,214,107,.35) 0,transparent 35%),linear-gradient(135deg,var(--teal) 0%,#2B6F9E 55%,var(--purple) 100%);
+  box-shadow:0 40px 80px -40px rgba(15,139,141,.6)}
+.contact-panel::before{content:"";position:absolute;inset:0;background-image:radial-gradient(rgba(255,255,255,.14) 1.2px,transparent 1.2px);background-size:22px 22px;mask-image:linear-gradient(270deg,transparent 0,#000 60%);-webkit-mask-image:linear-gradient(270deg,transparent 0,#000 60%);pointer-events:none}
+.contact-panel>*{position:relative}
+.contact .eyebrow{background:rgba(255,255,255,.18);color:#fff}
+.contact h2{color:#fff}
+.contact .hl{color:var(--sun)} .contact .hl svg path{stroke:rgba(255,255,255,.55)}
+.contact .sub{color:rgba(255,255,255,.85)}
+.mail{background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.28);backdrop-filter:blur(6px)}
+.mail small{color:rgba(255,255,255,.75)}
+.mail a{color:#fff}
+.links a{border-color:rgba(255,255,255,.4)}
+
+/* light footer */
+footer.site{background:#fff;color:var(--ink-2);border-top:1px solid var(--line);padding:64px 0 0;font-size:15px}
+.fgrid{display:grid;grid-template-columns:1.4fr 1fr 1.3fr 1fr;gap:40px}
+.fgrid h4{font-family:var(--head);font-size:16px;color:var(--ink);margin-bottom:14px}
+.fgrid a{text-decoration:none;display:block;margin-bottom:9px;color:var(--ink-2)}
+.fgrid a:hover{color:var(--teal)}
+.fbrand p{margin-top:14px;max-width:300px}
+.fbrand .brand{margin:0}
+.socials{display:flex;gap:10px;margin-top:4px}
+.socials a{width:40px;height:40px;border-radius:12px;display:grid;place-items:center;background:var(--mint);margin:0;font-weight:700;font-size:14px;color:var(--teal)}
+.socials a:nth-child(2){background:var(--lav);color:var(--purple)}
+.socials a:nth-child(3){background:#FFF3CF;color:#9A6B00}
+.fbottom{margin-top:50px;padding:22px 0;border-top:1px solid var(--line);display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px;font-size:13.5px;color:var(--ink-3)}
+.fbottom .heart{color:var(--coral)}
+@media (max-width:980px){.fgrid{grid-template-columns:1fr 1fr}.hero-panel{padding:48px 36px 56px}.contact-panel{padding:56px 36px}}
+@media (max-width:720px){
+  .topbar{font-size:12.5px}
+  header{padding:10px 0}
+  .nav nav{top:64px;border-radius:20px;border:1px solid var(--line);box-shadow:0 20px 40px -20px rgba(19,35,43,.3)}
+  .hero-panel{padding:36px 22px 44px;border-radius:26px}
+  .hello{flex-direction:column;align-items:flex-start;gap:12px}
+  .contact-panel{padding:44px 22px;border-radius:26px}
+  .fgrid{grid-template-columns:1fr}
+}
 </style>
 </head>
 <body id="top">
 
+<div class="topbar"><i></i>Taking new clients for January.<a href="#contact">Get free content ideas for your brand →</a></div>
 <header id="hdr">
   <div class="wrap nav">
     <a class="brand" href="#top"><span class="logo">SN</span><span><b>Samina Naz</b><span>Clockin Networks</span></span></a>
@@ -235,7 +300,6 @@ footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px}
       <a href="#work">Work</a>
       <a href="#copy">Copywriting</a>
       <a href="#services">Services</a>
-      <a href="guest-posts/">Guest Posts</a>
       <a href="#about">About</a>
       <a class="btn btn-dark" href="#contact">Get in touch</a>
     </nav>
@@ -244,13 +308,13 @@ footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px}
 
 <main>
 <section class="hero">
-  <span class="blob b1"></span><span class="blob b2"></span>
   <div class="wrap">
+    <div class="hero-panel">
     <div class="hero-grid">
       <div>
-        <span class="avail"><i></i>Taking new clients for January</span>
-        <h1><span class="note hi">Hi, I'm Samina 👋</span>Social media and copy for brands that want to be <span class="hl">taken seriously.<svg viewBox="0 0 200 20" preserveAspectRatio="none"><path d="M3 14 C 50 4, 120 4, 197 11"/></svg></span></h1>
-        <p class="lead">I'm Samina Naz, founder of Clockin Networks. I plan, write, design and run social media for businesses in the US, UK and UAE, and write the website, email and ad copy that turns attention into enquiries. My team also gets you guest posts and links on sites in your niche.</p>
+        <div class="hello"><span class="note">Hi, I'm Samina 👋</span><span class="avail"><i></i>Open for January</span></div>
+        <h1>Social media and copy for brands that want to be <span class="hl">taken seriously.<svg viewBox="0 0 200 20" preserveAspectRatio="none"><path d="M3 14 C 50 4, 120 4, 197 11"/></svg></span></h1>
+        <p class="lead">I'm Samina Naz, founder of Clockin Networks. I plan, write, design and run social media for businesses in the US, UK and UAE, and write the website, email and ad copy that turns attention into enquiries.</p>
         <div class="ctas">
           <a class="btn btn-dark" href="#work">See the work
             <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M3 8h10M9 4l4 4-4 4"/></svg></a>
@@ -266,6 +330,7 @@ footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px}
         <span class="sticker k3">Made by me ✍️</span>
       </div>
     </div>
+    </div>
     <div class="stats reveal">
       <div><b>3 yrs</b><span>writing and running content</span></div>
       <div><b>3</b><span>markets: US, UK and UAE</span></div>
@@ -275,7 +340,7 @@ footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px}
   </div>
 </section>
 
-<div class="marquee" aria-hidden="true"><div class="track"><span>Social media management</span><span>Reels &amp; carousels</span><span>Meta ad creatives</span><span>Website copy</span><span>Email sequences</span><span>LinkedIn content</span><span>On-page SEO</span><span>Guest posts</span><span>Social media management</span><span>Reels &amp; carousels</span><span>Meta ad creatives</span><span>Website copy</span><span>Email sequences</span><span>LinkedIn content</span><span>On-page SEO</span><span>Guest posts</span></div></div>
+<div class="marquee" aria-hidden="true"><div class="track"><span>Social media management</span><span>Reels &amp; carousels</span><span>Meta ad creatives</span><span>Website copy</span><span>Email sequences</span><span>LinkedIn content</span><span>SEO &amp; guest posts</span><span>Social media management</span><span>Reels &amp; carousels</span><span>Meta ad creatives</span><span>Website copy</span><span>Email sequences</span><span>LinkedIn content</span><span>SEO &amp; guest posts</span></div></div>
 
 <section id="work">
   <div class="wrap">
@@ -341,7 +406,7 @@ footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px}
   <div class="wrap">
     <div class="head reveal">
       <div><p class="eyebrow">Services</p><h2>What I can take <span class="hl">off your plate.<svg viewBox="0 0 200 20" preserveAspectRatio="none"><path d="M3 14 C 50 4, 120 4, 197 11"/></svg></span></h2></div>
-      <p>Hire me for one thing or hand over your whole online presence. My Clockin Networks team covers web development, SEO and guest posts when you need them.</p>
+      <p>Hire me for one thing or hand over your whole online presence. My Clockin Networks team covers web development and SEO when you need it.</p>
     </div>
     <div class="svc reveal">
       <div><span class="n">📱</span><h3>Social media management</h3><p>Monthly strategy, content calendar, posting and replies across Instagram, Facebook, LinkedIn and TikTok.</p></div>
@@ -349,11 +414,7 @@ footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px}
       <div><span class="n">📣</span><h3>Meta ad creatives</h3><p>Research-led ad angles, creatives and ad copy that speak to one buyer and one offer.</p></div>
       <div><span class="n">🌐</span><h3>Website and landing pages</h3><p>Home, service and landing pages that say what you do clearly and move visitors to enquire.</p></div>
       <div><span class="n">✍️</span><h3>Email and LinkedIn copy</h3><p>Sales sequences, welcome flows, founder posts and profile rewrites in your own voice.</p></div>
-      <div><span class="n">🔎</span><h3>On-page SEO</h3><p>Titles, headings, page copy and internal links set up so Google and your readers understand each page.</p></div>
-    </div>
-    <div class="drive-band">
-      <p><b>📝 Guest posts and link insertions</b> Choose from 1,265 sites. Every site shows its price, plus DR and traffic where we have them. From $35.</p>
-      <a class="btn btn-dark" href="guest-posts/">See sites and prices</a>
+      <div><span class="n">🔎</span><h3>SEO and guest posts</h3><p>On-page SEO written into the copy, and guest posts on vetted sites to build authority.</p></div>
     </div>
   </div>
 </section>
@@ -376,7 +437,7 @@ footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px}
     <div class="quote"><span class="mark">“</span><blockquote>Before I make anything, I ask one question: what does this reader need to understand, trust, or do?</blockquote><div class="sig">Samina Naz</div></div>
     <div class="body">
       <p>I'm Samina Naz, founder of Clockin Networks, based in Islamabad and working remotely with clients in the US, UK and UAE.</p>
-      <p>I started in SEO and link building, moved into copywriting, and now run social media end to end: strategy, captions, design, reels and posting. I still lead a team that handles outreach and web work, so I can bring in developers, SEO help and guest posts when a project needs them.</p>
+      <p>I started in SEO and link building, moved into copywriting, and now run social media end to end: strategy, captions, design, reels and posting. I still lead a team that handles outreach and web work, so I can bring in developers and SEO help when a project needs it.</p>
       <p>I keep everything organised in shared trackers and folders, so you always know what's planned, what's live and what's next.</p>
       <div class="facts">
         <div><span>Based in</span>Islamabad, Pakistan</div>
@@ -388,8 +449,8 @@ footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px}
 </section>
 
 <section id="contact" class="contact">
-  <span class="blob b1"></span><span class="blob b2"></span>
   <div class="wrap">
+  <div class="contact-panel">
     <p class="eyebrow">Say hello 👋</p>
     <h2 style="margin-top:16px">Let's make your brand <span class="hl">look and sound<svg viewBox="0 0 200 20" preserveAspectRatio="none"><path d="M3 14 C 50 4, 120 4, 197 11"/></svg></span> the way it should.</h2>
     <p class="sub">Send me your website or Instagram link and one line about your goal. I'll reply with a few clear ideas you can use, whether we work together or not.</p>
@@ -399,15 +460,28 @@ footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px}
     </div>
     <div class="links">
       <a href="https://drive.google.com/drive/folders/1eiMMZSqaCzREXa1egQXWhHayk-EpmB2Y" target="_blank" rel="noopener">📁 Portfolio folder</a>
-      <a href="guest-posts/">📝 Guest post sites</a>
       <a href="https://www.linkedin.com/in/samina-n" target="_blank" rel="noopener">💼 LinkedIn</a>
       <a href="https://instagram.com/saminanaz.seo" target="_blank" rel="noopener">📸 Instagram</a>
     </div>
   </div>
+  </div>
 </section>
 </main>
 
-<footer><div class="wrap"><span>© 2026 Samina Naz · Clockin Networks</span><span>Social media · Copywriting · SEO · Guest posts</span></div></footer>
+<footer class="site">
+  <div class="wrap">
+    <div class="fgrid">
+      <div class="fbrand">
+        <a class="brand" href="#top"><span class="logo">SN</span><span><b>Samina Naz</b><span>Clockin Networks</span></span></a>
+        <p>Social media, design and copy for brands in the US, UK and UAE. Based in Islamabad, working worldwide.</p>
+      </div>
+      <div><h4>Explore</h4><a href="#work">Selected work</a><a href="#copy">Copywriting</a><a href="#services">Services</a><a href="#about">About</a></div>
+      <div><h4>Contact</h4><a href="mailto:saminanaz.marketing@gmail.com">saminanaz.marketing@gmail.com</a><a href="mailto:samina@clockinnetworks.com">samina@clockinnetworks.com</a><a href="https://drive.google.com/drive/folders/1eiMMZSqaCzREXa1egQXWhHayk-EpmB2Y" target="_blank" rel="noopener">Full portfolio folder ↗</a></div>
+      <div><h4>Follow</h4><div class="socials"><a href="https://www.linkedin.com/in/samina-n" target="_blank" rel="noopener" aria-label="LinkedIn">in</a><a href="https://instagram.com/saminanaz.seo" target="_blank" rel="noopener" aria-label="Instagram">ig</a><a href="https://drive.google.com/drive/folders/1eiMMZSqaCzREXa1egQXWhHayk-EpmB2Y" target="_blank" rel="noopener" aria-label="Portfolio">📁</a></div></div>
+    </div>
+    <div class="fbottom"><span>© 2026 Samina Naz · Clockin Networks</span><span>Made with <span class="heart">♥</span> in Islamabad</span></div>
+  </div>
+</footer>
 
 <div class="lb" id="lb"><div class="cap" id="lbcap"></div></div>
 
@@ -415,6 +489,7 @@ footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px}
 (function(){
   var io="IntersectionObserver" in window?new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add("in");io.unobserve(e.target)}})},{threshold:.12}):null;
   document.querySelectorAll(".reveal").forEach(function(el){io?io.observe(el):el.classList.add("in")});
+  setTimeout(function(){document.querySelectorAll(".reveal").forEach(function(el){el.classList.add("in")})},2500);
   var hdr=document.getElementById('hdr');
   addEventListener('scroll',function(){hdr.classList.toggle('scrolled',scrollY>10)},{passive:true});
   var nav=document.getElementById('nav');
