@@ -253,7 +253,7 @@ header.scrolled .nav{box-shadow:0 14px 34px -14px rgba(19,35,43,.3)}
   background:radial-gradient(circle at 90% 10%,rgba(255,214,107,.35) 0,transparent 35%),linear-gradient(135deg,var(--teal) 0%,#2B6F9E 55%,var(--purple) 100%);
   box-shadow:0 40px 80px -40px rgba(15,139,141,.6)}
 .contact-panel::before{content:"";position:absolute;inset:0;background-image:radial-gradient(rgba(255,255,255,.14) 1.2px,transparent 1.2px);background-size:22px 22px;mask-image:linear-gradient(270deg,transparent 0,#000 60%);-webkit-mask-image:linear-gradient(270deg,transparent 0,#000 60%);pointer-events:none}
-.contact-panel>*{position:relative}
+.contact-panel>*:not(.circ){position:relative;z-index:1}
 .contact .eyebrow{background:rgba(255,255,255,.18);color:#fff}
 .contact h2{color:#fff}
 .contact .hl{color:var(--sun)} .contact .hl svg path{stroke:rgba(255,255,255,.55)}
@@ -341,9 +341,36 @@ footer.site .wrap{position:relative;z-index:1;padding-top:70px}
 .fbottom{border-top:1px solid rgba(255,255,255,.12);color:#8FA3AA;margin-top:30px}
 .fbottom .heart{color:var(--coral)}
 .contact{padding-bottom:60px}
+
+/* ===== round circles everywhere ===== */
+.circ{position:absolute;border-radius:50%;pointer-events:none;z-index:0}
+.hero-panel .circ{z-index:0}
+.hero-panel .c1{width:420px;height:420px;background:#BDEBD9;right:-110px;top:-120px;opacity:.85}
+.hero-panel .c2{width:260px;height:260px;background:#D9CCFB;right:28%;bottom:-120px;opacity:.9}
+.hero-panel .c3{width:90px;height:90px;background:var(--sun);left:46%;top:36px;opacity:.75}
+.hero-panel .c4{width:150px;height:150px;border:3px dashed rgba(123,92,214,.35);left:-50px;bottom:40px}
+.hero-panel .c5{width:26px;height:26px;background:var(--coral);left:40%;bottom:70px}
+.contact-panel .c1{width:360px;height:360px;background:rgba(255,255,255,.12);right:-90px;top:-110px}
+.contact-panel .c2{width:200px;height:200px;background:rgba(255,214,107,.35);left:-60px;bottom:-70px}
+.contact-panel .c3{width:110px;height:110px;border:3px dashed rgba(255,255,255,.35);right:18%;bottom:30px}
+footer.site .circ{z-index:0}
+footer.site .c1{width:460px;height:460px;background:#0F8B8D;opacity:.55;right:-140px;top:-160px}
+footer.site .c2{width:320px;height:320px;background:#7B5CD6;opacity:.55;left:-120px;bottom:-140px}
+footer.site .c3{width:120px;height:120px;background:var(--sun);opacity:.9;left:38%;top:-50px}
+footer.site .c4{width:70px;height:70px;background:var(--coral);opacity:.9;right:24%;bottom:120px}
+footer.site .c5{width:200px;height:200px;border:3px dashed rgba(183,234,214,.4);right:6%;bottom:-60px}
+footer.site .c6{width:34px;height:34px;background:var(--mint-2);left:12%;top:110px}
+.page-circles{position:fixed;inset:0;pointer-events:none;z-index:-1;overflow:hidden}
+.page-circles span{position:absolute;border-radius:50%}
+.page-circles .p1{width:380px;height:380px;background:#CDF3E4;left:-140px;top:30%;opacity:.7}
+.page-circles .p2{width:300px;height:300px;background:#E4DAFF;right:-100px;top:55%;opacity:.7}
+.page-circles .p3{width:120px;height:120px;background:#FFE7A6;right:12%;top:20%;opacity:.55}
+.page-circles .p4{width:180px;height:180px;border:3px dashed rgba(15,139,141,.22);left:8%;bottom:6%}
+@media (max-width:720px){.hero-panel .c1{width:260px;height:260px}.hero-panel .c3{display:none}footer.site .c1{width:300px;height:300px}}
 </style>
 </head>
 <body id="top">
+<div class="page-circles" aria-hidden="true"><span class="p1"></span><span class="p2"></span><span class="p3"></span><span class="p4"></span></div>
 
 <div class="topbar"><i></i>Taking new clients for January.<a href="#contact">Get free content ideas for your brand →</a></div>
 <header id="hdr">
@@ -364,6 +391,7 @@ footer.site .wrap{position:relative;z-index:1;padding-top:70px}
 <section class="hero">
   <div class="wrap">
     <div class="hero-panel">
+      <span class="circ c1"></span><span class="circ c2"></span><span class="circ c3"></span><span class="circ c4"></span><span class="circ c5"></span>
     <div class="hero-grid">
       <div>
         <div class="hello"><span class="note">Hi, I'm Samina 👋</span><span class="avail"><i></i>Open for January</span></div>
@@ -505,6 +533,7 @@ footer.site .wrap{position:relative;z-index:1;padding-top:70px}
 <section id="contact" class="contact">
   <div class="wrap">
   <div class="contact-panel">
+    <span class="circ c1"></span><span class="circ c2"></span><span class="circ c3"></span>
     <p class="eyebrow">Say hello 👋</p>
     <h2 style="margin-top:16px">Let's make your brand <span class="hl">look and sound<svg viewBox="0 0 200 20" preserveAspectRatio="none"><path d="M3 14 C 50 4, 120 4, 197 11"/></svg></span> the way it should.</h2>
     <p class="sub">Send me your website or Instagram link and one line about your goal. I'll reply with a few clear ideas you can use, whether we work together or not.</p>
@@ -523,6 +552,7 @@ footer.site .wrap{position:relative;z-index:1;padding-top:70px}
 </main>
 
 <footer class="site">
+  <span class="circ c1"></span><span class="circ c2"></span><span class="circ c3"></span><span class="circ c4"></span><span class="circ c5"></span><span class="circ c6"></span>
   <div class="wrap">
     <div class="fcta">
       <h3>Got a brand that deserves better content? <span>Let's talk.</span> ✨</h3>
