@@ -287,6 +287,60 @@ footer.site{background:#fff;color:var(--ink-2);border-top:1px solid var(--line);
   .contact-panel{padding:44px 22px;border-radius:26px}
   .fgrid{grid-template-columns:1fr}
 }
+
+/* ===== colourful page background ===== */
+body{background:
+  radial-gradient(900px 600px at 8% 0%, #CDF3E4 0, transparent 60%),
+  radial-gradient(800px 600px at 100% 12%, #E4DAFF 0, transparent 60%),
+  radial-gradient(700px 500px at 0% 55%, #FFE8D9 0, transparent 60%),
+  radial-gradient(800px 600px at 100% 70%, #D6EEFF 0, transparent 60%),
+  radial-gradient(700px 500px at 30% 100%, #FFF1C2 0, transparent 60%),
+  #F4F7F6;
+  background-attachment:fixed}
+body::before{content:"";position:fixed;inset:0;pointer-events:none;z-index:-1;background-image:radial-gradient(rgba(19,35,43,.07) 1.2px,transparent 1.2px);background-size:24px 24px}
+.hero-panel{background:radial-gradient(circle at 85% 15%,#BFEBDA 0,transparent 45%),radial-gradient(circle at 70% 95%,#D4C7FA 0,transparent 45%),radial-gradient(circle at 5% 90%,#FFE0CC 0,transparent 40%),linear-gradient(135deg,#E3F7EF 0%,#EEE7FF 100%);box-shadow:0 30px 60px -40px rgba(19,35,43,.35)}
+.copy{background:linear-gradient(135deg,#D9F4EA 0%,#DDEFFC 100%)}
+.process{background:linear-gradient(135deg,#ECE4FF 0%,#FFE9F0 100%)}
+.card{background:rgba(255,255,255,.92)}
+/* fun section dividers */
+.copy,.process{border-radius:44px;margin:0 16px}
+@media (max-width:720px){.copy,.process{border-radius:28px;margin:0 8px}}
+
+/* ===== dark, fun footer ===== */
+footer.site{position:relative;overflow:hidden;color:#C9D6DB;border:0;padding:0;margin-top:40px;border-radius:48px 48px 0 0;
+  background:radial-gradient(600px 400px at 10% 0%,rgba(15,139,141,.55) 0,transparent 60%),
+             radial-gradient(600px 400px at 95% 20%,rgba(123,92,214,.55) 0,transparent 60%),
+             radial-gradient(500px 300px at 60% 110%,rgba(255,138,115,.35) 0,transparent 60%),
+             linear-gradient(160deg,#0E2A33 0%,#1C1A45 100%)}
+footer.site::before{content:"";position:absolute;inset:0;background-image:radial-gradient(rgba(255,255,255,.08) 1.2px,transparent 1.2px);background-size:22px 22px;pointer-events:none}
+.fwave{display:block;width:100%;height:70px;margin-bottom:-1px}
+.fwave path{fill:#F4F7F6}
+footer.site .wrap{position:relative;z-index:1;padding-top:70px}
+.fcta{display:flex;justify-content:space-between;align-items:center;gap:24px;flex-wrap:wrap;padding-bottom:50px;margin-bottom:50px;border-bottom:1px dashed rgba(255,255,255,.18)}
+.fcta h3{font-size:clamp(28px,3.4vw,42px);color:#fff;max-width:620px}
+.fcta h3 span{color:var(--sun)}
+.fcta .btn{background:var(--sun);border-color:var(--sun);color:var(--ink);box-shadow:0 6px 0 #C79A1E}
+.fcta .btn:hover{box-shadow:0 8px 0 #C79A1E}
+.fgrid h4{color:#fff;display:flex;align-items:center;gap:8px}
+.fgrid h4::before{content:"";width:10px;height:10px;border-radius:3px;background:var(--mint-2);transform:rotate(45deg)}
+.fgrid div:nth-child(3) h4::before{background:var(--lav-2)}
+.fgrid div:nth-child(4) h4::before{background:var(--sun)}
+.fgrid a{color:#C9D6DB}
+.fgrid a:hover{color:var(--sun);transform:translateX(3px)}
+.fgrid a{transition:color .2s, transform .2s}
+.fbrand .brand b{color:#fff}
+.fbrand .brand span span{color:#9FB2B9}
+.fbrand p{color:#AFC0C6}
+.socials a{width:46px;height:46px;border-radius:14px;font-size:15px;transition:transform .2s}
+.socials a:hover{transform:translateY(-4px) rotate(-6deg)}
+.socials a:nth-child(1){background:var(--mint-2);color:var(--teal-d)}
+.socials a:nth-child(2){background:var(--lav-2);color:#4B2FA8}
+.socials a:nth-child(3){background:var(--sun);color:var(--ink)}
+.fbig{font-family:var(--head);font-weight:800;font-size:clamp(64px,13vw,190px);line-height:.8;letter-spacing:-.04em;margin-top:56px;text-align:center;
+  background:linear-gradient(90deg,#5FD3B5,#9C86F0,#FF9F86,#FFD66B);-webkit-background-clip:text;background-clip:text;color:transparent;opacity:.9;user-select:none}
+.fbottom{border-top:1px solid rgba(255,255,255,.12);color:#8FA3AA;margin-top:30px}
+.fbottom .heart{color:var(--coral)}
+.contact{padding-bottom:60px}
 </style>
 </head>
 <body id="top">
@@ -470,6 +524,11 @@ footer.site{background:#fff;color:var(--ink-2);border-top:1px solid var(--line);
 
 <footer class="site">
   <div class="wrap">
+    <div class="fcta">
+      <h3>Got a brand that deserves better content? <span>Let's talk.</span> ✨</h3>
+      <a class="btn" href="mailto:saminanaz.marketing@gmail.com">Email me
+        <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M3 8h10M9 4l4 4-4 4"/></svg></a>
+    </div>
     <div class="fgrid">
       <div class="fbrand">
         <a class="brand" href="#top"><span class="logo">SN</span><span><b>Samina Naz</b><span>Clockin Networks</span></span></a>
@@ -479,6 +538,7 @@ footer.site{background:#fff;color:var(--ink-2);border-top:1px solid var(--line);
       <div><h4>Contact</h4><a href="mailto:saminanaz.marketing@gmail.com">saminanaz.marketing@gmail.com</a><a href="mailto:samina@clockinnetworks.com">samina@clockinnetworks.com</a><a href="https://drive.google.com/drive/folders/1eiMMZSqaCzREXa1egQXWhHayk-EpmB2Y" target="_blank" rel="noopener">Full portfolio folder ↗</a></div>
       <div><h4>Follow</h4><div class="socials"><a href="https://www.linkedin.com/in/samina-n" target="_blank" rel="noopener" aria-label="LinkedIn">in</a><a href="https://instagram.com/saminanaz.seo" target="_blank" rel="noopener" aria-label="Instagram">ig</a><a href="https://drive.google.com/drive/folders/1eiMMZSqaCzREXa1egQXWhHayk-EpmB2Y" target="_blank" rel="noopener" aria-label="Portfolio">📁</a></div></div>
     </div>
+    <div class="fbig" aria-hidden="true">Samina Naz</div>
     <div class="fbottom"><span>© 2026 Samina Naz · Clockin Networks</span><span>Made with <span class="heart">♥</span> in Islamabad</span></div>
   </div>
 </footer>
